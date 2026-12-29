@@ -1,0 +1,6 @@
+{
+  "name": "kapi",
+  "version": "0.1.0",
+  "description": "Kapi, a pixel-art capybara in a graduation cap who keeps you company and reacts to tool calls",
+  "types": "./types/index.d.ts"
+}
